@@ -6,6 +6,7 @@
 ---
 
 ## 1. Estructura de Carpeta y Archivos del Proyecto
+![alt text](image-1.png)
 ```text
 u3-p10-pDesenfoque-img-0070/
 ├── requirements.txt
@@ -67,20 +68,35 @@ Ordena los valores de intensidad en una vecindad de tamaño **`15`** y seleccion
 ---
 
 ## 4. Salida de Ejecución en Consola
+![alt text](image.png)
 ```text
-Cargando imagen original (David Bowie - Lista 26)...
-
-1. Aplicando Desenfoque Gaussiano...
-Guardada como '1_desenfoque_gaussiano.jpg'.
-
-2. Aplicando Convolucion 2D...
-Guardada como '2_convolucion.jpg'.
-
-3. Aplicando Desenfoque de Caja...
-Guardada como '3_desenfoque_caja.jpg'.
-
-4. Aplicando Desenfoque de Mediana...
-Guardada como '4_desenfoque_mediana.jpg'.
-
+Cargando imagen original (David Bowie - Lista 26)...
+
+
+
+1. Aplicando Desenfoque Gaussiano...
+
+Guardada como '1_desenfoque_gaussiano.jpg'.
+
+
+
+2. Aplicando Convolucion 2D...
+
+Guardada como '2_convolucion.jpg'.
+
+
+
+3. Aplicando Desenfoque de Caja...
+
+Guardada como '3_desenfoque_caja.jpg'.
+
+
+
+4. Aplicando Desenfoque de Mediana...
+
+Guardada como '4_desenfoque_mediana.jpg'.
+
+
+
 Practica completada! Revisa las 4 imagenes generadas en tu carpeta.
 ```
